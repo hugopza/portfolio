@@ -53,6 +53,19 @@ export const work: EditorialProject[] = [
     ],
   },
   {
+    slug: "yournextroute",
+    repository: "https://github.com/hugopza/yournextroute",
+    name: "yourNextRoute",
+    summary: "A personal hub for job searching that keeps offers, companies and applications organised in one place.",
+    year: "2026",
+    context: "Independent project · In progress",
+    tools: ["React", "TypeScript", "FastAPI", "PostgreSQL", "Docker"],
+    paragraphs: [
+      "Offers from different job boards are collected in a single dashboard, where users can discover companies and follow each application through its stages. An assistant helps prepare tailored CVs and messages, but the user always decides what gets sent.",
+      "The app runs locally with a React front end and a FastAPI back end on PostgreSQL. Each user’s data is kept separate from day one, and connectors bring in offers from boards such as Greenhouse and Ashby.",
+    ],
+  },
+  {
     slug: "encaixa-cv",
     name: "Encaixa CV",
     summary:
