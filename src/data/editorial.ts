@@ -28,14 +28,14 @@ export const work: EditorialProject[] = [
     slug: "stride",
     repository: "https://github.com/hugopza/stride-routes",
     name: "Stride",
-    summary:
-      "An app for finding walking and cycling routes when you know the kind of outing you want, but not which path to take.",
+    summary: "A training app for runners preparing a race, with a plan that combines running and gym work.",
     year: "2026",
     context: "Independent project",
-    tools: ["Expo", "React Native", "OpenRouteService", "Supabase"],
+    tools: ["Next.js", "TypeScript", "Supabase", "OpenRouteService", "MapLibre"],
     paragraphs: [
-      "Users choose an activity, distance and preferred surface. They can also add places they want to pass through. Stride uses these preferences to generate routes that can be viewed on a map, saved or exported as GPX files to follow on other devices.",
-      "The app is built with React Native, using OpenRouteService to calculate routes and Supabase to manage data.",
+      "Runners enter a race date and a goal time, and Stride builds the plan backwards from there. Workouts arrive from Intervals.icu, and the app asks how each session felt. When something needs to change for safety, it proposes the change and the runner decides. Only warning symptoms stop the plan.",
+      "The plan comes from fixed rules based on documented sources, with no AI while the app is running. It is built with Next.js and TypeScript, uses Supabase to manage data and can be installed on a phone from the browser.",
+      "Stride began as a route generator for walking and cycling. Routes are still part of it, now chosen to suit each running session: flat for fast work and more varied for easy and long runs. They can be exported as GPX files.",
     ],
   },
   {
