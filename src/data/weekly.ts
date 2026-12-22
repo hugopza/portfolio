@@ -14,6 +14,77 @@ export interface WeeklyPost {
 // Add entries here using the example in README.md. Only published entries get pages.
 export const weeklyPosts: WeeklyPost[] = [
   {
+    slug: "week-7-crowdmatch",
+    title: "Week 7: CrowdMatch",
+    date: "2026-12-22",
+    summary: "A new project about artists and venues, and an honest answer about what the data allows.",
+    published: true,
+    sections: [
+      {
+        title: "CrowdMatch",
+        paragraphs: [
+          "It started last Sunday with a simple question: how many followers of a music venue also follow a given artist? I built an engine that compares two lists of followers and tested it with synthetic data.",
+          "The feasibility study gave a clear answer: today I found no acceptable source that gives this number for accounts you don’t own. So the tool doesn’t download anything from Instagram. It compares lists that their owners export themselves, and it says so when a result can’t be verified.",
+          "On Monday I added a radar to CrowdMatch: a first version that suggests emerging artists to look into, using open sources like Wikipedia page views and MusicBrainz. It is still an experiment: attention on Wikipedia is not the same as people buying tickets.",
+        ],
+        links: [{ label: "CrowdMatch on GitHub", href: "https://github.com/hugopza/crowdmatch" }],
+      },
+      {
+        title: "In AI this week",
+        paragraphs: [
+          "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Monday, at the same prices as the previous versions. Sonnet 5.6 is also the new default model on Claude’s free plan, so better models are reaching people who don’t pay for them.",
+        ],
+        links: [
+          {
+            label: "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+            href: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "week-6-videos-running-and-a-game-idea",
+    title: "Week 6: Videos, running and a game idea",
+    date: "2026-12-18",
+    summary: "Starting viral-studio, taking Stride to version 0.7.0 and exploring what it takes to make a game.",
+    published: true,
+    sections: [
+      {
+        title: "viral-studio",
+        paragraphs: [
+          "This week I started viral-studio, a pipeline that makes short animated explainer videos in Spanish. Coding agents research the topic, write the script and plan the scenes. Then code takes care of the animation, sound and quality checks. Each claim needs a source or has to be marked as unverified, or the build stops.",
+          "The narration took several tries. I tested different synthetic voices and rewrote scripts so they sound better out loud. By the end of the week I was already researching how to structure longer videos.",
+        ],
+      },
+      {
+        title: "Stride 0.7.0",
+        paragraphs: [
+          "Stride began as a route generator and is now a training app for runners preparing a race. Its training engine went from 0.5.0 to 0.7.0 this week. Version 0.6.0 let runners move a session to any day ahead and prepared the app for testers, and 0.7.0 improved how the plan adapts after a break.",
+        ],
+        links: [{ label: "Stride on GitHub", href: "https://github.com/hugopza/stride-routes" }],
+      },
+      {
+        title: "Trying a game factory",
+        paragraphs: [
+          "I also explored making small games for Steam with the help of agents. For now there is no game, only the groundwork: market research, some concepts, a comparison of engines and a roadmap.",
+        ],
+      },
+      {
+        title: "In AI this week",
+        paragraphs: [
+          "Google released Gemini Helium, a faster and cheaper model for high-volume work and subagents. Google says it matches the top intelligence score of Gemini Hydrogen with over 40% fewer output tokens. Efficiency matters a lot when several agents work at the same time.",
+        ],
+        links: [
+          {
+            label: "Introducing Gemini Helium",
+            href: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "week-5-organising-the-job-search",
     title: "Week 5: Organising the job search",
     date: "2026-12-08",
